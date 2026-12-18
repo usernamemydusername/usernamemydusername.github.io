@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Selected Projects | Yidan Mei</title><link>https://usernamemydusername.github.io/project/</link><atom:link href="https://usernamemydusername.github.io/project/index.xml" rel="self" type="application/rss+xml"/><description>Selected Projects</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate><image><url>https://usernamemydusername.github.io/media/icon_hu7729264130191091259.png</url><title>Selected Projects</title><link>https://usernamemydusername.github.io/project/</link></image><item><title>Tripsensus: A Collaborative Group Travel Planner</title><link>https://usernamemydusername.github.io/project/tripsensus/</link><pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate><guid>https://usernamemydusername.github.io/project/tripsensus/</guid><description>&lt;p>&lt;strong>Sep 2026 – Dec 2026&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>An AI travel planner built with Next.js, React, TypeScript and Supabase: map-based place search, itinerary management and real-time collaboration&lt;/li>
+&lt;li>Led the architecture and full-stack development of the collaboration module: Owner/Editor/Reviewer roles, itinerary branching, data sync and change-proposal approval&lt;/li>
+&lt;li>Designed the AI agent module and connected it to collaboration, so the agent proposes itinerary changes that apply to a shared trip only after approval&lt;/li>
+&lt;/ul></description></item><item><title>Context-Aware Taxi Destination Prediction via Heterogeneous Urban Graphs</title><link>https://usernamemydusername.github.io/project/taxi-urban-graphs/</link><pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate><guid>https://usernamemydusername.github.io/project/taxi-urban-graphs/</guid><description>&lt;p>&lt;strong>Jan 2026 – May 2026&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Combined million-scale Porto taxi trajectory prefixes with OpenStreetMap roads and POIs, recasting destination prediction as heterogeneous urban graph learning&lt;/li>
+&lt;li>Built a graph of region, road and POI nodes and modeled trajectories with GRU, HeteroSAGE and HGT&lt;/li>
+&lt;li>Against Markov, MLP, homogeneous and heterogeneous GNN baselines, HGT gave the best overall Recall@K and spatial error&lt;/li>
+&lt;/ul></description></item><item><title>SYMBOLOGY: A Symbolic Programmable Canvas</title><link>https://usernamemydusername.github.io/project/symbology/</link><pubDate>Mon, 25 Aug 2025 00:00:00 +0000</pubDate><guid>https://usernamemydusername.github.io/project/symbology/</guid><description>&lt;p>&lt;strong>Aug 2025 – Dec 2025&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>A full-stack programmable canvas with authentication, project collaboration, modular SVG editing, permissions and version history&lt;/li>
+&lt;li>Designed a many-to-many user–project schema and a self-referencing version table; Gemini and GPT turn natural language into SVG/JSON edits&lt;/li>
+&lt;/ul></description></item><item><title>Constant and Stochastic Volatility Models in Finance</title><link>https://usernamemydusername.github.io/project/stochastic-volatility/</link><pubDate>Wed, 10 Jan 2024 00:00:00 +0000</pubDate><guid>https://usernamemydusername.github.io/project/stochastic-volatility/</guid><description>&lt;p>&lt;strong>Jan 2024 – May 2024&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Derived geometric Brownian motion, Black–Scholes and Heston, and used NASDAQ-100 realized volatility to show where constant volatility breaks down in option pricing&lt;/li>
+&lt;li>Estimated Heston parameters from AMD prices and simulated 1,000 half-year stochastic volatility paths by Monte Carlo&lt;/li>
+&lt;/ul></description></item></channel></rss>
